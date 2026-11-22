@@ -1,5 +1,3 @@
-# Mods and Sorting
-
 **English** | [Русский](Моды-и-сортировка)
 
 The **Mods** tab is the main one. On the left are the "Available Mods" (installed but turned off), on the right the "Active Mods" (the game loads them from top to bottom).

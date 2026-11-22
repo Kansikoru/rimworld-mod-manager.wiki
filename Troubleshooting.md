@@ -1,5 +1,3 @@
-# Troubleshooting
-
 **English** | [Русский](Частые-проблемы)
 
 ### The game doesn't see the new load order

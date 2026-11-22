@@ -1,5 +1,3 @@
-# Companion Mod
-
 **English** | [Русский](Мод-компаньон)
 
 A tiny mod from this program for RimWorld 1.6 and 1.7. It changes nothing in the game, needs no other mods and can be removed at any time. It is updated with the program.

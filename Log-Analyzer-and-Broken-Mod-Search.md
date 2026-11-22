@@ -1,5 +1,3 @@
-# Log Analyzer and Broken Mod Search
-
 **English** | [Русский](Анализатор-логов-и-поиск-сломанного-мода)
 
 ## Log Analyzer

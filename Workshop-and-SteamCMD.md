@@ -1,5 +1,3 @@
-# Workshop and SteamCMD
-
 **English** | [Русский](Workshop-и-SteamCMD)
 
 ## The Workshop tab

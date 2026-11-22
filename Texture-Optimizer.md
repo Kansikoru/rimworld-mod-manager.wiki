@@ -1,5 +1,3 @@
-# Texture Optimizer
-
 **English** | [Русский](Оптимизатор-текстур)
 
 The **Optimizer** tab converts mod textures from PNG/JPG to DDS — a ready compressed format the game loads without decoding. Big modpacks start faster and need less video memory. Works for RimWorld 1.6 and 1.7.

@@ -1,5 +1,3 @@
-# Settings
-
 **English** | [Русский](Настройки)
 
 The **Settings** tab (gear icon). Everything you change is kept between runs.

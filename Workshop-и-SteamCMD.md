@@ -1,5 +1,3 @@
-# Workshop и SteamCMD
-
 [English](Workshop-and-SteamCMD) | **Русский**
 
 ## Вкладка Workshop

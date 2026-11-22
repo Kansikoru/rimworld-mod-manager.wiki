@@ -1,5 +1,3 @@
-# Modpacks
-
 **English** | [Русский](Сборки)
 
 A modpack is a saved list of mods in a set order. You can have as many as you like and switch between them. They are kept in the game's `ModLists` folder, so the game's own mod menu shows them too.

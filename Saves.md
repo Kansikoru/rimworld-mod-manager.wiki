@@ -1,5 +1,3 @@
-# Saves
-
 **English** | [Русский](Сохранения)
 
 The **Saves** tab shows which mods each save was made with: what's missing, and how to enable the mods exactly as in the save.

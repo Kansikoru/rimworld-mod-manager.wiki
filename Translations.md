@@ -1,5 +1,3 @@
-# Translations
-
 **English** | [Русский](Переводы)
 
 The **Translations** tab searches the Steam Workshop for translations of your mods into a chosen language.
