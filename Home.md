@@ -6,13 +6,21 @@
 
 A mod and load order manager for RimWorld 1.6 (Unity) and 1.7 (Waylith). Runs on Windows, no installation needed. The interface is in English, Russian and Chinese.
 
+![RimWorld Mod Manager](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/preview.png)
+
 **Download:** [the latest release](https://github.com/Kansikoru/rimworld-mod-manager/releases/latest) — the `rimworld-mod-manager.exe` file.
 
 ### Getting started
 
-1. Run `rimworld-mod-manager.exe`. The program finds the game folder, the Workshop mods folder and `ModsConfig.xml` by itself. If something isn't found, open **Settings** → "Paths Configuration" and press "Detect paths automatically" or "Browse...".
+1. Run `rimworld-mod-manager.exe`. The program finds the game folder, the Workshop mods folder and `ModsConfig.xml` by itself. If something isn't found, open **Settings** → "Folders and files" and press "Detect paths automatically" or "Browse...".
 2. On the **Mods** tab turn on the mods you want, press "Auto-Sort", then "Save Order" — only then does the game see the changes.
 3. Press "Play".
+
+### The window
+
+- The tabs are in the side bar on the left, under the "Play" button, grouped into "Library" and "Tools". Next to Mods, Modpacks and Saves you see how many there are; the Workshop item shows how many mods have updates. On the first start only **Mods** and **Workshop** are shown; turn on Modpacks, Saves, Translations, Optimizer and Log Analyzer in **Settings** → "Tabs".
+- **Ctrl+K** (or the search button above Settings) searches the whole program: tabs, settings sections, modpacks, saves and actions such as "Auto-sort", "Save the order", "Play", "Rescan mods", "Analyze the log", "Check mod updates".
+- "Report a bug" and "Suggest an idea" are in **Settings** → "App".
 
 ### Pages
 
@@ -43,13 +51,21 @@ Settings, cache and backups are in `%LOCALAPPDATA%\RimWorldModManager`. Modpacks
 
 Менеджер модов и порядка загрузки для RimWorld 1.6 (Unity) и 1.7 (Waylith). Работает под Windows, установка не нужна. Интерфейс на русском, английском и китайском.
 
+![RimWorld Mod Manager](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/preview.png)
+
 **Скачать:** [последний релиз](https://github.com/Kansikoru/rimworld-mod-manager/releases/latest) — файл `rimworld-mod-manager.exe`.
 
 ### С чего начать
 
-1. Запустите `rimworld-mod-manager.exe`. Программа сама найдёт папку игры, папку модов Workshop и `ModsConfig.xml`. Если что-то не нашлось — откройте **Настройки** → «Пути к файлам и каталогам» и нажмите «Определить пути автоматически» или «Обзор...».
+1. Запустите `rimworld-mod-manager.exe`. Программа сама найдёт папку игры, папку модов Workshop и `ModsConfig.xml`. Если что-то не нашлось — откройте **Настройки** → «Папки и файлы» и нажмите «Определить пути автоматически» или «Обзор...».
 2. На вкладке **Моды** включите нужные моды, нажмите «Авто-сортировка», затем «Сохранить порядок» — только после этого игра увидит изменения.
 3. Нажмите «Играть».
+
+### Окно программы
+
+- Вкладки — в боковой панели слева, под кнопкой «Играть», в группах «Библиотека» и «Инструменты». Рядом с «Модами», «Сборками» и «Сохранениями» видно, сколько их; у Workshop — сколько модов можно обновить. При первом запуске видны только **Моды** и **Workshop**; «Сборки», «Сохранения», «Переводы», «Оптимизацию» и «Анализатор логов» включите в **Настройках** → «Вкладки».
+- **Ctrl+K** (или кнопка поиска над «Настройками») — поиск по всей программе: вкладки, разделы настроек, сборки, сохранения и действия вроде «Авто-сортировка», «Сохранить порядок», «Играть», «Пересканировать моды», «Анализировать лог», «Проверить обновления модов».
+- «Нашёл баг» и «Есть идея» — в **Настройках** → «Программа».
 
 ### Разделы
 

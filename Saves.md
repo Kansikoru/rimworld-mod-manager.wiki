@@ -2,6 +2,8 @@
 
 The **Saves** tab shows which mods each save was made with: what's missing, and how to enable the mods exactly as in the save.
 
+![The Saves tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/saves.png)
+
 ## What a save shows
 
 Pick a save in the list. You see:
@@ -20,7 +22,7 @@ If some mods aren't installed, they can be downloaded just like the missing mods
 
 - A save can be renamed or deleted (the `.rws` file goes to the Recycle Bin).
 - "Read the saves folder again" — if saves appeared while the program was open.
-- Before every game launch from the program, the latest modified save is copied into `Saves/Backups` (turned on in Settings, along with how many copies to keep). "Backups folder" opens it.
+- Before every game launch from the program, the latest modified save is copied into `Saves/Backups` (turned on in Settings → "Game launch", along with how many copies to keep). "Backups folder" opens it.
 
 ## Protecting the last save
 

@@ -5,7 +5,7 @@ A tiny mod from this program for RimWorld 1.6 and 1.7. It changes nothing in the
 ## What it gives
 
 - **Exact loading time.** Once the game has loaded, the companion writes the loading time to Player.log. Without it the program only estimates the time.
-- **"From the game: video memory and conflicts"** — a card in the Log Analyzer with what really was in the game during the last loading:
+- **"From the game: video memory and conflicts"** — in the Log Analyzer, the "In-game load" section: what really was in the game during the last loading:
   - "Textures in video memory" — how much video memory each mod's textures took (1.6 only: on 1.7 the game uploads and evicts textures itself). The video memory check before "Play" uses these numbers too;
   - "Replaced defs" — which mod replaced another mod's defs although neither names the other. Sometimes it's on purpose (compatibility, retextures), sometimes that is the conflict;
   - "Game methods several mods patch". Red: two or more mods rewrite the method's code — the most common place for mods to break each other. Yellow: one mod rewrites it, or its patch can cancel the method for the others.
@@ -13,7 +13,7 @@ A tiny mod from this program for RimWorld 1.6 and 1.7. It changes nothing in the
 
 ## Install and remove
 
-Settings → the "Companion mod: exact loading time" card:
+Settings → "Companion mod":
 - "Install and turn on" — the mod appears in the game's Mods folder and at the end of the active list. If the list has unsaved changes, press "Save Order";
 - "Update" — when the program says "On, but outdated";
 - "Turn on" — when it's installed but turned off;

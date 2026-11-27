@@ -10,15 +10,15 @@ RimWorld 1.7 resets the mod list if `ModsConfig.xml` was written by 1.6. Enable 
 
 ### The program didn't find the game or the mods
 
-Settings → "Paths Configuration" → "Detect paths automatically". If that doesn't help, set the game folder, the Workshop mods folder and `ModsConfig.xml` with "Browse...".
+Settings → "Folders and files" → "Detect paths automatically". If that doesn't help, set the game folder, the Workshop mods folder and `ModsConfig.xml` with "Browse...".
 
 ### Subscribing doesn't work: "steam_api64.dll not found"
 
-Check the game folder in Settings and press "Check Steam API". The Steam client must be running. If your game isn't from Steam, turn on downloads through [SteamCMD](Workshop-and-SteamCMD#steamcmd--mods-without-the-steam-client).
+Check the game folder in Settings → "Folders and files" and press "Check Steam API". The Steam client must be running. If your game isn't from Steam, turn on downloads through [SteamCMD](Workshop-and-SteamCMD#steamcmd--mods-without-the-steam-client).
 
 ### The Workshop tab shows "HTTP 500" or a server error
 
-It usually passes in a few minutes — press "Try again" or "Open in the browser". If the error stays (it happens in countries where Steam shows RimWorld's pages only to age-verified accounts), turn on "Workshop: search through the Steam client when the site refuses" in Settings.
+It usually passes in a few minutes — press "Try again" or "Open in the browser". If the error stays (it happens in countries where Steam shows RimWorld's pages only to age-verified accounts), turn on "Workshop: search through the Steam client when the site refuses" in Settings → "Steam and SteamCMD".
 
 ### A downloaded mod isn't in the list
 
@@ -58,7 +58,7 @@ Before saving — **Ctrl+Z**. After saving — the history icon above the active
 
 ### Moving the program to another computer
 
-Settings → "Settings in a file" → "Save to file…", then "Load from file…" on the new computer. See [Settings](Settings#settings-in-a-file).
+Settings → "App" → "Settings in a file" → "Save to file…", then "Load from file…" on the new computer. See [Settings](Settings#settings-in-a-file).
 
 ### The program closed by itself
 

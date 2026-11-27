@@ -2,6 +2,8 @@
 
 The **Optimizer** tab converts mod textures from PNG/JPG to DDS — a ready compressed format the game loads without decoding. Big modpacks start faster and need less video memory. Works for RimWorld 1.6 and 1.7.
 
+![The Optimizer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/optimizer.png)
+
 ## How it works
 
 - BC7 for textures with transparency, BC1 for the rest, with mipmaps, no stretching.

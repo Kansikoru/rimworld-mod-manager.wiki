@@ -4,11 +4,16 @@
 
 The **Log Analyzer** tab reads the game's `Player.log` (1.6 and 1.7 formats) and looks for the mods behind errors or a crash.
 
-- **"Analyze"** — read the latest log. If the log isn't in the usual folder — "Select log file manually".
-- The **"Report"** tab has the summary ("The log is clean" or how many problem mods were found) and the culprit mods with the cause, an explanation and a stack excerpt.
-- The **"Full log"** tab has the whole log with search and a filter: "All", "Errors", "Warnings", "Info".
-- **"Copy for AI"** — a ready question for an AI assistant: what happened, which mods are suspects, the last lines of the log.
-- **"Save report"** — as text (`.txt`) or HTML.
+![The Log Analyzer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/log-analyzer.png)
+
+The tab is split into sections, listed on the left: "Overview", "Errors", "Full log", "What changed", "Find the broken mod", "Load time", "In-game load".
+
+- **"Analyze"** (on the left) — read the latest log. If the log isn't in the usual folder — "Select log file manually".
+- **"Overview"** — the summary ("The log is clean" or how many problem mods were found), the log's file, lines and errors, and the buttons below.
+- **"Errors"** — the culprit mods with the cause, an explanation and a stack excerpt. The number next to the section shows how many there are.
+- **"Full log"** — the whole log with search and a filter: "All", "Errors", "Warnings", "Info".
+- **"Copy for AI"** (in "Overview") — a ready question for an AI assistant: what happened, which mods are suspects, the last lines of the log.
+- **"Save report"** (in "Overview") — as text (`.txt`) or HTML.
 
 Common cases are explained in plain words:
 - **Graphics card reset (887a0005)** — the graphics driver was reset while loading a texture, usually from running out of video memory. The series of `failed to create 2D texture` errors after it is a consequence, not the cause. Smaller textures help — the "Go to Optimizer" button.
@@ -17,24 +22,24 @@ Common cases are explained in plain words:
 
 On the Mods tab, a mod with errors in the latest log gets an "errors in log" badge.
 
-### Changes since last working run
+### What changed since the last working run
 
-After a run without a crash the program keeps a snapshot of the mods and their file dates. If the game starts crashing, the **"Changes since last working run"** card shows which mods were updated, added or removed, and whether the order changed. You can also take the snapshot by hand — "Save as working run". "Find the culprit among updated and added mods" starts the broken mod search among those only.
+After a run without a crash the program keeps a snapshot of the mods and their file dates. If the game starts crashing, the **"What changed"** section shows which mods were updated, added or removed, and whether the order changed. You can also take the snapshot by hand — "Save as working run". "Find the culprit among updated and added mods" starts the broken mod search among those only.
 
 ### Loading time
 
-Every launch of the game from the program is timed and kept in the "Launch history" — e.g. loading got 40 s longer "after adding X".
+The "Load time" section. Every launch of the game from the program is timed and kept in the "Launch history" — e.g. loading got 40 s longer "after adding X".
 
 - The [companion mod](Companion-Mod) gives the exact time. Without it the program estimates the time from the game's behaviour: loading is over when the game window answers again and for 10 seconds the game neither works the CPU, nor reads the disk, nor takes memory, nor writes the log.
 - **"Which mods load the longest"** — loading split by mod (files, code, defs). The game writes this only with "Verbose logging"; "Launch the game with timing" turns it on for one launch and off again once the game closes. Wait for the main menu and close the game — the result shows up here.
-- **"Mods' load in the game"** (needs the companion mod) — how much of each game tick the mods' own code takes. Press "Measure on the next launch", load a save and play two minutes at normal speed; the result shows up after the game is closed.
+- **"Mods' load in the game"** (the "In-game load" section, needs the companion mod) — how much of each game tick the mods' own code takes. Press "Measure on the next launch", load a save and play two minutes at normal speed; the result shows up after the game is closed.
 
 ## Find the broken mod
 
 For when the log doesn't point at the culprit. The program turns off half of the mods at a time; you start the game and say whether the problem is still there. In a few launches this finds the mod that causes it, or two mods that only break together. About 8 launches for 200 mods.
 
 1. Save the load order and close RimWorld.
-2. In the analyzer, on the "Find the broken mod" card, press **"Find the culprit"**.
+2. In the analyzer, in the "Find the broken mod" section, press **"Find the culprit"**.
 3. In "Never turn off", Core, DLC, Harmony and frameworks are already ticked. Tick other mods you trust too — the search gets faster. Press "Start the search".
 4. At every step — "Enable these mods and start the game" (or "Enable only" to start the game yourself). Mods that the enabled ones need are turned on along with them.
 5. Check in the game and answer "Yes, still there" or "No, all works". If the game crashes or doesn't start, that's a "Yes" too. When the game closes, the program checks Player.log and answers by itself if the result is clear.

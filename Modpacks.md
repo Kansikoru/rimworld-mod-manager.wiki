@@ -2,6 +2,8 @@
 
 A modpack is a saved list of mods in a set order. You can have as many as you like and switch between them. They are kept in the game's `ModLists` folder, so the game's own mod menu shows them too.
 
+![The Modpacks tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/modpacks.png)
+
 ## Make a modpack
 
 On the **Modpacks** tab:
@@ -13,10 +15,11 @@ On the **Modpacks** tab:
 
 ## Enable a modpack
 
-Pick a modpack to see its mods and actions. "Search modpacks…" helps find it.
+The modpacks are listed on the left; pick one to see its mods and actions. "Search modpacks…" helps find it. In a wide window the modpack's mods show in a column on the right, with their icons and badges.
 - **"Enable"** — load the modpack and save it for the game right away.
 - **"Enable and play"** — the same, then start the game.
 - "Open in Mods" — load the modpack on the Mods tab without saving, to adjust it first.
+- The other actions are in the **"More"** menu: "Save current order here", "Duplicate", "Rename", "Compare", "Merge with…", "Export…", "Copy as list", "Delete".
 
 The enabled modpack is marked "● Enabled". "Details" show the game version, the number of mods, how many are "Not on disk", and how it differs "Vs. the game now".
 
@@ -37,6 +40,7 @@ The enabled modpack is marked "● Enabled". "Details" show the game version, th
 If some of the modpack's mods aren't installed, you see "Mods not installed: N".
 - "Subscribe to missing (N)" — Steam downloads them itself; when it's done, press "Rescan Mods" on the Mods tab.
 - If mods are downloaded with SteamCMD — "Download missing — SteamCMD (N)".
+- A mod the author removed or hid in the Workshop is marked "removed from the Workshop", and the card says "Removed from the Workshop: N". It can't be downloaded any more: take it out of the modpack or use a replacement (another version of this mod, e.g. a "Continued" or a fork).
 - Mods without a Workshop link (local mods and DLC) have to be found by hand. "Load the Workshop database (47 MB)" and "Find by name (N)" help, see [Workshop and SteamCMD](Workshop-and-SteamCMD#missing-mods-without-a-link).
 
 ## Mod settings with the modpack

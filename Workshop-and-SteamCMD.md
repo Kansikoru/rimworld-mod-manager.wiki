@@ -4,7 +4,9 @@
 
 RimWorld mods from the Steam Workshop right in the program: search, previews and descriptions.
 
-- **"Mods"**: the "Search the Workshop…" field, sorting ("Popular this week", "Popular this month", "Most subscribed", "Newest", "Recently updated") and a game version filter ("Any version" or a specific one). Turn pages with "Back" / "Next".
+![The Workshop tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/workshop.png)
+
+- **"Mods"**: the "Search the Workshop…" field, sorting ("Popular this week", "Popular this month", "Most subscribed", "Newest", "Recently updated") and the **"Tags"** menu: the type ("Mod", "Translation", "Scenario") and the game version ("Any version" or a specific one); "Clear tags" turns them all off. Turn pages with "Back" / "Next".
 - Pick a mod to see its description, subscribers, update date and dependencies: which are installed and which aren't.
 - **"Download"** or **"Download with dependencies (+N)"**. Downloads go through Steam or SteamCMD, as set in Settings. Installed mods are marked "installed".
 - **"Collections"**: search collections, see their mods ("N of M installed"), "Save as a modpack" (Core, your DLCs and the collection's mods, already in load order), and a button that downloads every mod of the collection you don't have yet.
@@ -15,13 +17,13 @@ Every mod's menu on the Mods tab has "Open in the Workshop tab".
 
 Sometimes the Steam site answers with a server error. The program asks again by itself; if that doesn't help — "Try again" or "Open in the browser".
 
-In some countries Steam shows RimWorld's community pages only to age-verified accounts, and the site turns the program away without a sign-in. Then turn on **"Workshop: search through the Steam client when the site refuses"** in Settings. The list comes through your running Steam client, from the account you're signed in to — the way the game itself gets it. While it asks, Steam briefly shows "Playing RimWorld".
+In some countries Steam shows RimWorld's community pages only to age-verified accounts, and the site turns the program away without a sign-in. Then turn on **"Workshop: search through the Steam client when the site refuses"** in Settings → "Steam and SteamCMD". The list comes through your running Steam client, from the account you're signed in to — the way the game itself gets it. While it asks, Steam briefly shows "Playing RimWorld".
 
 ## SteamCMD — mods without the Steam client
 
 SteamCMD is Valve's Workshop download tool. RimWorld allows anonymous mod downloads, so no account or Steam client is needed. It's for copies of the game without Steam (GOG, for example).
 
-- Turned on in Settings, the "SteamCMD — mods without the Steam client" card: "Download mods with SteamCMD instead of subscribing in Steam". If the Steam client isn't found, mods are downloaded with SteamCMD anyway.
+- Turned on in Settings → "Steam and SteamCMD", the "SteamCMD — mods without the Steam client" card: "Download mods with SteamCMD instead of subscribing in Steam". If the Steam client isn't found, mods are downloaded with SteamCMD anyway.
 - SteamCMD installs itself with the first mod download (about 45 MB), or with "Install SteamCMD".
 - Mods are kept in the SteamCMD folder, and the game's Mods folder gets a link to each. "Other folder…" changes where they are kept.
 - Every "Subscribe" and "Download" button in the program then downloads with SteamCMD. The download window shows each mod's state ("waiting", "downloading", "in Mods", "not downloaded") and the "SteamCMD log"; "Retry the failed ones (N)" tries again. Common reasons for a failure: the author removed or hid the mod, or a big mod timed out.
