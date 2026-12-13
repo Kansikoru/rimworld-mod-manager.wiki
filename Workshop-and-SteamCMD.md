@@ -2,7 +2,7 @@
 
 ## The Workshop tab
 
-RimWorld mods from the Steam Workshop right in the program: search, previews and descriptions.
+Open **Workshop** to find a mod, read its description and check its requirements. Subscribe through Steam if you use the client. To download mods without the client, see **SteamCMD** below.
 
 ![The Workshop tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/workshop.png)
 
@@ -17,7 +17,7 @@ Every mod's menu on the Mods tab has "Open in the Workshop tab".
 
 Sometimes the Steam site answers with a server error. The program asks again by itself; if that doesn't help — "Try again" or "Open in the browser".
 
-In some countries Steam shows RimWorld's community pages only to age-verified accounts, and the site turns the program away without a sign-in. Then turn on **"Workshop: search through the Steam client when the site refuses"** in Settings → "Steam and SteamCMD". The list comes through your running Steam client, from the account you're signed in to — the way the game itself gets it. While it asks, Steam briefly shows "Playing RimWorld".
+If Steam requires age verification, sign in to the Steam client with a verified account. Open **Settings → Steam and SteamCMD** and enable **Workshop: search through the Steam client when the site refuses**. Your profile may briefly show “Playing RimWorld” during a search.
 
 ## SteamCMD — mods without the Steam client
 

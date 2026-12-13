@@ -1,6 +1,6 @@
 **English** | [Русский](Сборки)
 
-A modpack is a saved list of mods in a set order. You can have as many as you like and switch between them. They are kept in the game's `ModLists` folder, so the game's own mod menu shows them too.
+Keep a separate modpack for each colony to switch between load orders without rearranging mods by hand. Each modpack stores a list of mods in load order. RimWorld reads these lists from `ModLists`, so they also appear in the game’s mod menu.
 
 ![The Modpacks tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/modpacks.png)
 
@@ -40,7 +40,7 @@ The enabled modpack is marked "● Enabled". "Details" show the game version, th
 If some of the modpack's mods aren't installed, you see "Mods not installed: N".
 - "Subscribe to missing (N)" — Steam downloads them itself; when it's done, press "Rescan Mods" on the Mods tab.
 - If mods are downloaded with SteamCMD — "Download missing — SteamCMD (N)".
-- A mod the author removed or hid in the Workshop is marked "removed from the Workshop", and the card says "Removed from the Workshop: N". It can't be downloaded any more: take it out of the modpack or use a replacement (another version of this mod, e.g. a "Continued" or a fork).
+- If a mod is marked “removed from the Workshop”, check whether you still have a local copy. If you don’t, remove the mod from the pack or look for a maintained version, such as a Continued edition.
 - Mods without a Workshop link (local mods and DLC) have to be found by hand. "Load the Workshop database (47 MB)" and "Find by name (N)" help, see [Workshop and SteamCMD](Workshop-and-SteamCMD#missing-mods-without-a-link).
 
 ## Mod settings with the modpack

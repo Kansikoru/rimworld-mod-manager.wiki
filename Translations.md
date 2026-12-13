@@ -1,6 +1,6 @@
 **English** | [Русский](Переводы)
 
-The **Translations** tab searches the Steam Workshop for translations of your mods into a chosen language. The "Target Language" is chosen on the left, above the sections: "For my mods", "Workshop search", "Installed".
+Choose a target language on the left of the **Translations** tab. Use **For my mods** to check your active list, **Workshop search** to find a specific translation or **Installed** to review translations you already have.
 
 ![The Translations tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/translations.png)
 
@@ -8,7 +8,7 @@ The **Translations** tab searches the Steam Workshop for translations of your mo
 
 1. Choose the "Target Language" — one of 13 popular languages.
 2. In the "For my mods" section press **"Find translations for my mods"**. The program checks every active mod; mods that already have this language are skipped. Found translations show up right away; "Stop" ends the search.
-3. Only translations whose title has the mod's name and the chosen language are shown. Tick the ones you want ("Tick all" / "Untick all") and press "Subscribe to ticked (N)" — or "Download ticked — SteamCMD (N)" if mods are downloaded with SteamCMD.
+3. Check the results. Each title must contain both the mod name and the target language. Select the translations you want and click **Subscribe to ticked** or **Download ticked — SteamCMD**.
 
 After the download, turn the translations on in the Mods tab and press "Auto-Sort": each translation goes after its mod.
 
@@ -24,4 +24,4 @@ The "Installed" section has the installed translations into the chosen language.
 - The trash icon of a translation ("Delete and unsubscribe") removes one translation.
 - "Delete All Translations" removes every translation into the chosen language.
 
-The program asks before deleting. The mods are unsubscribed in Steam, and their folders go to the Windows Recycle Bin, where they can be restored from.
+Check the list before confirming. The manager unsubscribes you from the selected translations on Steam and moves their folders to the trash.

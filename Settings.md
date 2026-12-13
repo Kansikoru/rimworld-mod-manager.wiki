@@ -1,6 +1,6 @@
 **English** | [Русский](Настройки)
 
-The **Settings** tab (gear icon at the bottom of the side bar). Everything you change is kept between runs. The settings are split into sections, listed on the left: Appearance, Tabs, Folders and files, Game launch, Steam and SteamCMD, Companion mod, Load order, Versions and copies, App. The search (Ctrl+K) finds a section by its name too.
+Click the gear at the bottom of the sidebar. Choose a section on the left or press **Ctrl+K** and type its name. For example, search for **Folders and files** to change the game path.
 
 ![The Settings tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/settings.png)
 
@@ -79,11 +79,15 @@ The "X after Y" rules added by "Remember this place in the load order" in an act
 
 All of the program's settings in one zip file — for a backup or for moving to another computer.
 
-- **"Save to file…"** — the archive gets the paths and launch options, the program's layout, own load order rules, mod colours, modpack tags and pictures, modpack mod settings, own categories, hidden mod copies, the optimizer's exclusion list and the rules database. Caches, logs, previous mod versions and `ModsConfig.xml` backups are not included.
+- **Save to file…** creates a ZIP with paths, launch options, layout, sorting rules and the rules database. It includes mod colours and categories, modpack tags and images, per-pack mod settings, hidden duplicates and optimizer exclusions. Cache files, logs, older mod versions and `ModsConfig.xml` backups stay outside the archive.
 - **"Load from file…"** — replaces the current settings with the file's. The current ones are kept first in `settings_before_import.zip` in the program's folder, so you can bring them back with the same "Load from file…".
 - After loading, the program offers "Restart" (or "Later"): the new settings apply after the restart, and until then the program won't write over them. If the load order isn't saved, save it or undo the changes first.
 - Paths that don't exist on the new computer are skipped — set them again in "Folders and files".
 
 ## The program's folder
 
-Settings, cache, backups and `crash_log.txt` are kept in `%LOCALAPPDATA%\RimWorldModManager`.
+The manager stores settings, backups, cache files and `crash_log.txt` in the following locations by default.
+
+- Windows — `%LOCALAPPDATA%\RimWorldModManager`
+- Linux — `~/.local/share/RimWorldModManager` (`$XDG_DATA_HOME/RimWorldModManager` if set)
+- macOS — `~/Library/Application Support/RimWorldModManager`

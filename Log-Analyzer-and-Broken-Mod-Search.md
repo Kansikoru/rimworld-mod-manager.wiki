@@ -2,7 +2,7 @@
 
 ## Log Analyzer
 
-The **Log Analyzer** tab reads the game's `Player.log` (1.6 and 1.7 formats) and looks for the mods behind errors or a crash.
+If RimWorld crashes or reports errors, open **Log Analyzer**. It reads `Player.log` from RimWorld 1.6 or 1.7 and highlights mods associated with errors. Check the error details before deciding which mod caused the crash.
 
 ![The Log Analyzer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/log-analyzer.png)
 
@@ -24,7 +24,9 @@ On the Mods tab, a mod with errors in the latest log gets an "errors in log" bad
 
 ### What changed since the last working run
 
-After a run without a crash the program keeps a snapshot of the mods and their file dates. If the game starts crashing, the **"What changed"** section shows which mods were updated, added or removed, and whether the order changed. You can also take the snapshot by hand — "Save as working run". "Find the culprit among updated and added mods" starts the broken mod search among those only.
+After a successful run the manager records the mod list and file dates. Click **Save as working run** to capture a snapshot manually.
+
+If crashes start, open **What changed** to check for removed mods, updates and changes in load order. Choose **Find the culprit among updated and added mods** to test only new or updated mods.
 
 ### Loading time
 

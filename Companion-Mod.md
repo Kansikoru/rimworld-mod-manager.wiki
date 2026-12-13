@@ -1,6 +1,6 @@
 **English** | [Русский](Мод-компаньон)
 
-A tiny mod from this program for RimWorld 1.6 and 1.7. It changes nothing in the game, needs no other mods and can be removed at any time. It is updated with the program.
+The companion mod measures how long RimWorld takes to load and sends game data to the manager. It supports RimWorld 1.6 and 1.7, updates with the manager and requires no other mods. You can remove it at any time.
 
 ## What it gives
 
@@ -8,7 +8,7 @@ A tiny mod from this program for RimWorld 1.6 and 1.7. It changes nothing in the
 - **"From the game: video memory and conflicts"** — in the Log Analyzer, the "In-game load" section: what really was in the game during the last loading:
   - "Textures in video memory" — how much video memory each mod's textures took (1.6 only: on 1.7 the game uploads and evicts textures itself). The video memory check before "Play" uses these numbers too;
   - "Replaced defs" — which mod replaced another mod's defs although neither names the other. Sometimes it's on purpose (compatibility, retextures), sometimes that is the conflict;
-  - "Game methods several mods patch". Red: two or more mods rewrite the method's code — the most common place for mods to break each other. Yellow: one mod rewrites it, or its patch can cancel the method for the others.
+  - Under **Game methods several mods patch**, red means at least two mods rewrite the same method. Yellow means one mod rewrites it or a patch can stop it from running. Start with the red entries when investigating a conflict.
 - **"Mods' load in the game"** — measures how much of each game tick the mods' code takes (see [Log Analyzer](Log-Analyzer-and-Broken-Mod-Search#loading-time)).
 
 ## Install and remove

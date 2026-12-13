@@ -2,7 +2,7 @@
 
 ### The game doesn't see the new load order
 
-Press **"Save Order"** on the Mods tab. While "● unsaved" is shown, the game reads the old `ModsConfig.xml`. If the game is running at that moment, the order applies after it restarts, and changing mods inside the game overwrites the file — close the game before saving.
+Close RimWorld, open **Mods** and click **Save Order**. Start the game again. While the manager shows “● unsaved”, RimWorld reads the previous list from `ModsConfig.xml`. Changing the list in the game overwrites that file.
 
 ### The mod list was reset after moving from 1.6 to 1.7
 
@@ -38,7 +38,7 @@ The "up to 1.6" badge and the "No 1.7" chip mark mods that don't list support fo
 
 ### The game crashes with error 887a0005
 
-The graphics card was reset — most often from running out of video memory. On 1.6, downscale textures in the [optimizer](Texture-Optimizer) ("Max size" 2048 or 1024). On 1.7 the game compresses textures itself — turn off some of the heaviest mods (the warning before "Play" names them). Update your graphics card driver.
+The graphics driver reset. If video memory is running low, try reducing **Max size** to 2048 or 1024 in the [optimizer](Texture-Optimizer) on RimWorld 1.6. On 1.7, try disabling a few mods listed in the memory warning. Check for graphics driver updates.
 
 ### Textures are upside down in the game
 
@@ -62,4 +62,4 @@ Settings → "App" → "Settings in a file" → "Save to file…", then "Load fr
 
 ### The program closed by itself
 
-[Open an issue](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml) and attach `crash_log.txt` from `%LOCALAPPDATA%\RimWorldModManager`. Give the program's version, RimWorld's version and where the game is from (Steam, GOG or another copy).
+[Open an issue](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml) and attach `crash_log.txt` from the [manager’s data directory](Settings). Give the program's version, RimWorld's version and where the game is from (Steam, GOG or another copy).

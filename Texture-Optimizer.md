@@ -1,6 +1,6 @@
 **English** | [Русский](Оптимизатор-текстур)
 
-The **Optimizer** tab converts mod textures from PNG/JPG to DDS — a ready compressed format the game loads without decoding. Big modpacks start faster and need less video memory. Works for RimWorld 1.6 and 1.7.
+Use **Optimizer** to convert PNG and JPG mod textures to DDS for RimWorld 1.6 and 1.7. This can reduce loading times and video memory use, especially with large modpacks.
 
 ![The Optimizer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/optimizer.png)
 
@@ -21,7 +21,7 @@ The **Optimizer** tab converts mod textures from PNG/JPG to DDS — a ready comp
 2. "Max size": "No limit", 2048, 1024 or 512. Larger textures are downscaled preserving the aspect ratio. Each halving of the sides saves 4x video memory — the main cure for crashes from running out of video memory.
 3. Optionally:
    - "Force re-encode existing DDS";
-   - "Move source PNG/JPG to backup" — sources go to `%LOCALAPPDATA%\RimWorldModManager\texture_backup` and come back with a rollback. Leave it off if you have enough disk space: some mods read PNG files directly;
+   - "Move source PNG/JPG to backup" — sources go to the `texture_backup` folder in the [manager’s data directory](Settings) and come back with a rollback. Leave it off if you have enough disk space: some mods read PNG files directly;
    - "CPU Threads" — how many threads to use.
 4. "Scan" shows how many textures will be converted and how much video memory that saves. **"Start Optimization"** runs the conversion, "Stop" interrupts it.
 
@@ -44,4 +44,4 @@ If you converted textures for one game version and play another, they show upsid
 
 ## Video memory check before playing
 
-Before "Play" the program estimates how much video memory the textures of active mods will take. If they fill almost all of the graphics card's memory, you see "Warning: High Video Memory" with the "Heaviest mods:" list and the "Optimize textures" and "Launch anyway" buttons. With the [companion mod](Companion-Mod) on 1.6, a measurement from the last run replaces the estimate.
+If the active textures could use nearly all available video memory, the manager lists the most demanding mods before launch. Choose **Optimize textures** or **Launch anyway**. On RimWorld 1.6 with the [companion mod](Companion-Mod), the manager uses the previous run’s measurement when available.
