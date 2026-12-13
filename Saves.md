@@ -1,29 +1,41 @@
 **English** | [Русский](Сохранения)
 
-The **Saves** tab shows which mods each save was made with: what's missing, and how to enable the mods exactly as in the save.
+Use **Saves** to check which mods you need to continue a game and restore their load order. If the tab is missing from the sidebar, open **Settings → Tabs** and enable **Saves**.
 
 ![The Saves tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/saves.png)
 
-## What a save shows
+## Compare mod lists
 
-Pick a save in the list. You see:
-- when it was saved, its size and game version. If the save was made in another version, the program warns you: the game may open it, but some mods may behave differently;
-- "Mods in the save (N)" marked as "Enabled now", "Installed but disabled", "Not on disk", "Enabled but not in the save";
-- whether the current mod list matches the save: the same mods, only a different order, or a different list.
+Select a save to see its date, file size and RimWorld version. If you've moved from 1.6 to 1.7, for example, check that your mods support the new game version.
 
-## Enable mods as in the save
+**Mods in the save** shows whether the active mods and their order match the save. Use the labels to check any differences.
 
-- **"Enable as in the save"** — the save's mods in its order go to the Mods tab. The game sees them after "Save Order".
-- **"Save as modpack"** — make a modpack with this save's mods, to enable it from the Modpacks tab.
+| Label | What to check |
+|---|---|
+| Enabled now | These mods are already active. Their order may differ. |
+| Installed but disabled | You already have these mods. You can enable them without downloading them again. |
+| Not on disk | The manager couldn't find these mods in the game or Workshop folders. |
+| Enabled but not in the save | These mods are active now but weren't on the list when you saved the game. |
 
-If some mods aren't installed, they can be downloaded just like the missing mods of a modpack: by subscribing, with SteamCMD, through the Workshop database or by name (see [Workshop and SteamCMD](Workshop-and-SteamCMD#missing-mods-without-a-link)). The game often writes mods into a save without a Workshop link — the link database finds most of them.
+## Restore the load order from a save
 
-## Rename, delete, backups
+1. Select the save and click **Enable as in the save**. The manager replaces your active list with the list from the save. The save file stays unchanged.
+2. If any mods are marked **Not on disk**, subscribe to them on Steam or download them with SteamCMD. **Enable as in the save** keeps their places in the list but doesn't download their files.
+3. Open **Mods** and review the list. Skip **Auto-Sort** if you want to keep the original order.
+4. Click **Save Order**, then launch RimWorld and load your save.
 
-- A save can be renamed or deleted (the `.rws` file goes to the Recycle Bin).
-- "Read the saves folder again" — if saves appeared while the program was open.
-- Before every game launch from the program, the latest modified save is copied into `Saves/Backups` (turned on in Settings → "Game launch", along with how many copies to keep). "Backups folder" opens it.
+If the save doesn't include a Workshop link, look up the mod in the Workshop database or search by name. See [Missing mods without a link](Workshop-and-SteamCMD#missing-mods-without-a-link).
 
-## Protecting the last save
+To keep your current list active and use the saved game's mods later, click **Save as modpack**. You'll find the new modpack under [Modpacks](Modpacks).
 
-If on the Mods tab you turn off mods your newest save was made with, the program asks whether you really want that — the "The last save needs these mods" window. More in [Mods and Sorting](Mods-and-Sorting#warning-about-the-last-save).
+## Files and backups
+
+While the tab is open, the manager checks for new saves every 30 seconds. Click **Read the saves folder again** to refresh the list immediately. You can also rename a save or move its `.rws` file to the trash.
+
+Open **Settings → Game launch** to enable backups and choose how many to keep. Each time you launch RimWorld from the manager, it copies **the most recently modified save**. This may be different from the one you selected.
+
+Click **Backups folder** to open `Saves/Backups`.
+
+## Disabling a mod used by your latest save
+
+When you disable one of these mods on the **Mods** tab, the manager offers to turn it back on. See [Warning about the last save](Mods-and-Sorting#warning-about-the-last-save) for when the warning appears and what happens if you leave the mod disabled.
