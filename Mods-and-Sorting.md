@@ -1,106 +1,128 @@
 **English** | [Русский](Моды-и-сортировка)
 
-The **Mods** tab is the main one. On the left are the "Available Mods" (installed but turned off), on the right the "Active Mods" (the game loads them from top to bottom).
+Use the **Mods** tab to choose which mods RimWorld loads and in what order. **Available Mods** lists installed mods that are turned off. RimWorld loads **Active Mods** from top to bottom.
 
 ![The Mods tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/mods-en.png)
 
 ## Turn a mod on or off
 
-- The **+** button of a mod in "Available Mods", or dragging the mod to the right, turns it on.
-- Dragging it back to the left, or "Deactivate" in the mod's menu, turns it off.
-- Select several mods with Ctrl+click and Shift+click, or draw a frame with the mouse, as in Windows Explorer: press on a mod that isn't selected (or on empty space) and drag. With Ctrl held, the frame adds to what is already selected. The menu then offers "Activate selected (N)" and "Deactivate selected (N)".
-- Dragging a selected mod moves the whole selected group. Dragging a mod that isn't selected draws the frame instead.
-- Change the order in "Active Mods" by dragging, or with the "Move up" / "Move down" arrows above the list.
-- "Enable All" and "Disable All" act on the whole list. With a filter or a search on, they turn into "Enable Shown" and "Disable Shown" and act only on the mods shown in the list. Core stays on.
+1. Click **+** next to a mod or drag it to **Active Mods**. To turn it off, drag it back to **Available Mods** or use its right-click menu.
+2. Drag an active mod into position, use the arrows above the list or click **Auto-Sort**.
+3. Click **Save Order** to apply your changes. Until then, RimWorld uses the previous list. If you click **Play** or close the manager with unsaved changes, it will ask what to do.
 
-> **Important.** The game sees nothing until you press **"Save Order"**. Unsaved changes are marked "● unsaved". If you press "Play" or close the program without saving, it asks what to do.
+### Select several mods
+
+Hold **Ctrl** to select individual mods or **Shift** to select a range. You can also start on an unselected mod or an empty space and drag across the list. Hold **Ctrl** as you drag to add to your selection.
+
+Drag any selected mod to move the group. Right-click the selection to activate or deactivate the whole group.
+
+**Enable All** and **Disable All** apply to their respective lists. If you filter a list or use its search box, **Enable Shown** and **Disable Shown** apply to all matching results, including those outside the window. Core stays enabled.
 
 ## Undo a change (Ctrl+Z / Ctrl+Y)
 
-Every change of the active list — turning mods on or off, dragging, sorting, "Auto-fix", loading a modpack or a save — becomes a step, up to 100 steps.
+On the **Mods** tab, click outside any text field. Press **Ctrl+Z** to undo a change and **Ctrl+Y** or **Ctrl+Shift+Z** to redo it. You can also click the undo button next to the unsaved changes indicator.
 
-- **Ctrl+Z** undoes the last change, **Ctrl+Y** (or Ctrl+Shift+Z) redoes it. It works on the Mods tab when the cursor is not in a text field.
-- There is also an undo button next to "● unsaved".
+Before saving, you can undo up to 100 changes to the active list, including sorting, automatic fixes and loading a list from a modpack or saved game.
 
-Undo works until you save. To bring back an order saved earlier, press the history icon above the active list: the "Load order history" window keeps copies of `ModsConfig.xml` from the last 30 saves. Pick a copy and press "Restore" — the list shows up as unsaved.
+To restore an earlier saved order, click the history icon above **Active Mods**. The manager backs up `ModsConfig.xml` before each save and keeps the last 30 copies. Select a copy, click **Restore**, review the list and click **Save Order**.
 
 ![The Load order history window](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/load-history.png)
 
 ## Search, filters and sorting
 
-- "Search mods..." and "Search active..." look up mods by name.
-- The filters are in one row above the lists (in a narrow window they fold behind a "Filters" button):
-  - "Local" — mods from the game's Mods folder; "Workshop" — Steam Workshop subscriptions (no Core or DLC). Only one of these two can be on at a time;
-  - "Updates" — mods with a newer version in the Workshop;
-  - "No 1.7" (or "No 1.6") — mods that don't declare support for the installed game version;
-  - the **"DLC"** menu — "Needs Royalty", "Needs Ideology", "Needs Biotech", "Needs Anomaly", "Needs Odyssey": mods that need this DLC by their About.xml. The mod's row has a DLC badge too; it is red when the DLC isn't installed, and such a mod won't load;
-  - the **"Categories"** menu — categories detected from each mod's content (races, factions, buildings, weapons, QoL and more). A mod's category can be set by hand in the "Categories" item of its menu; "Detect automatically" brings back the one the program found;
-  - the **"Color"** menu — the colour marks (see below).
+Each list has its own search box. Both accept a mod name or `packageId`. You can also search **Available Mods** by author.
 
-  A menu shows how many of its filters are on. A filter that has no mods isn't shown.
-- Above "Available Mods" there is a drop-down for their order: "Folder order", "By name", "By subscribers", "By Workshop update", "By size", "By date added". Subscribers and update dates come from the Steam Workshop when first chosen, the size is counted from the folders. Mods without data go last.
+The filters above the lists apply to both lists. In a narrow window, click **Filters** to see them. The manager hides options with no matches. A number next to a menu shows how many filters you selected.
+
+- Choose **Local** for mods in the game's `Mods` folder or **Workshop** for Steam Workshop mods. The Workshop filter excludes Core and DLC. You can select one source at a time.
+- **Updates** shows mods with a newer version on the Workshop.
+- **No 1.7** or **No 1.6** shows mods whose authors haven't listed your game version. These mods may still work.
+- **DLC** shows mods that require a particular expansion. The manager reads the requirements from `About.xml` and marks missing expansions in red.
+- **Categories** groups mods by content, such as races or buildings. Right-click a mod to change its category or switch back to automatic detection.
+- **Color** shows mods with the selected colour marks.
+
+Sorting **Available Mods** changes only how the list appears. Keep the folder order or sort by name, subscribers, Workshop update date, size or date added. The manager fetches Workshop statistics or calculates folder sizes when you first choose the corresponding option. Mods with missing data appear last.
 
 ## Colour marks
 
-The mod's menu (right-click) has **"Colour"**: red, orange, yellow, green, blue, purple or "No colour". For several selected mods — "Colour of selected (N)". The colour shows as a dot before the name in both lists.
+Right-click a mod and choose **Colour**, or choose **Colour of selected** for a group. A dot appears next to the mod name in either list. Choose **No colour** to remove the mark.
 
-A colour in the "Color" filter menu shows the mods of that colour; together with "Enable Shown" / "Disable Shown" it turns a whole group of mods on or off at once. Right-click the colour for "Delete all mods of this colour (N)…" (asks first).
+For example, mark the mods in a group green, select green in the **Color** filter and click **Enable Shown**.
+
+> Right-clicking a colour in the filter offers to delete every mod of that colour. Confirming deletes the mods themselves.
 
 ## Mod details and relations
 
-When you select a mod, "Mod Details" show on the right (or under the active list — switch with "Move the details under the active mods list" / "On the right"): author, game versions, dependencies, where the mod is from (Steam Workshop or a local mod).
+Select a mod to see its author, supported game versions, dependencies and source. You can place **Mod Details** on the right or below **Active Mods**.
 
-Both lists highlight related mods: "translation", "add-on", "main mod", "dependency", "needs it".
+Both lists highlight translations, add-ons, the base mod and dependencies. You can also see which other mods require the selected mod.
 
-Badges in a mod's row:
-- "up to 1.6" — the mod doesn't declare support for the installed game version (usually not a problem);
-- "update" / "updated for this version" — the Workshop has a newer version;
-- "not in Workshop" — the author removed or hid the mod; freeze its version so you don't lose it;
-- "frozen" — the mod's version doesn't update;
-- "errors in log" — Player.log had errors from this mod on the last run; click to open the analyzer;
-- "… translation" — the Workshop has a translation into the chosen language.
+| Indicator | Meaning |
+|---|---|
+| Up to 1.6 | The latest game version listed by the author is 1.6. |
+| Update available or updated for this version | A newer version is available on the Workshop. |
+| Not in Workshop | The Workshop page is unavailable. Freeze the installed version to keep a copy. |
+| Frozen | The game uses a fixed version of the mod. |
+| Log errors | The latest `Player.log` contains errors linked to this mod. Click the indicator to open the analyzer. |
+| Translation | The Workshop has a translation in your chosen language. |
 
 ## Dependencies, incompatibilities and copies
 
-An alert shows above the lists when:
-- a mod needed by another one is off or in the wrong place — "Auto-fix" turns it on and moves it. A mod that stands above a mod it needs is listed by name ("X" is above "Y" but has to load after it), and **"Move after it"** puts it right after that mod;
-- a needed mod isn't installed — the alert says which mod needs which, by the name from the mod's About.xml (the packageId shows on hover). **"Find on the Workshop"** opens the needed mod's page on the Workshop tab, or searches for it by name if its page isn't known. "Download missing (N)" downloads every one the Workshop database knows (after the download "Auto-fix" turns them on). If the needed mod is only a translation's original you don't use, turn the translation off;
-- two mods are incompatible — the "Turn off" button for one of the pair (auto-fix leaves incompatible mods alone).
+The summary above the lists counts missing or disabled dependencies, load order problems and conflicts. Only categories with problems appear.
 
-"Ignore" hides the alert until the next sort or the end of the session; it comes back if a new problem appears.
+Click **Auto-fix** when available. It enables installed dependencies and adjusts the load order. If any problems remain, the suggestions open automatically. If there is no automatic fix, click **Details**. You can scroll through the suggestions separately from the mod lists.
 
-If one mod is installed twice (say, from the Workshop and in the Mods folder), a list of copies shows up: keep one. A copy you keep on purpose can be hidden with "Ignore" — it shows again if the mod's folders change. To bring hidden ones back: Settings → "Versions and copies" → "Hidden mod copies: N" → "Show again".
+| Problem | What to do |
+|---|---|
+| A mod loads before its dependency | Click **Move after it** to place the mod immediately after its dependency. |
+| A required mod is missing | Click **Find on the Workshop** to open its page or search by name. Hover over the name to see its `packageId`. |
+| Several mods are missing | Click **Download missing** to get the mods the manager can identify in the Workshop database. When the downloads finish, click **Auto-fix** again. |
+| A translation requires a mod you don't use | Turn off the translation. |
+| Two mods are incompatible | Choose which mod to keep and click **Turn off** for the other. Auto-fix leaves both enabled. |
+| Two mods require each other | Reordering can't resolve this. Check the requirements and versions of both mods. |
+
+**Ignore** hides the warning until the next sort or the end of the session. A new problem brings it back.
+
+### Duplicate copies
+
+If a mod appears in both the Workshop folder and the game's `Mods` folder, check which copy you need. If you keep both intentionally, click **Ignore** in the duplicates list. The warning returns if the mod's folders change.
+
+To see hidden copies again, open **Settings → Versions and copies** and click **Show again** next to the hidden copy count.
 
 ## Warning about the last save
 
-If a change turns off mods your newest save was made with, the program shows **"The last save needs these mods"**: "Turn back on" undoes the change, "Keep them off" leaves it as is. Without those mods the save may not load, or lose the items, buildings and pawns they add. The window doesn't show when a whole modpack, save or backup is loaded.
+If you disable mods used by your latest save, the manager offers two options. **Turn back on** undoes the change. **Keep them off** leaves the mods disabled. Without those mods, the save may fail to load or lose items, buildings and pawns they added.
+
+This warning doesn't appear when you load an entire modpack, a list from a save or a backup.
 
 ## Auto-Sort
 
-**"Auto-Sort"** orders the active mods by:
-- the mods' own About.xml — dependencies, `loadAfter` / `loadBefore`, `*ByVersion` blocks;
-- the community rules database (updated in [Settings](Settings));
-- your own rules.
+**Auto-Sort** uses dependencies and `loadAfter`, `loadBefore` and `*ByVersion` rules from each mod's `About.xml`. It also checks your rules and the community database. You can update the database in [Settings](Settings).
 
 ### Own load order rules
 
-If sorting puts a mod in the wrong place (a translation before its mod, for example): put the mod where you want it in the active list and pick **"Remember this place in the load order"** in its menu. The program adds a rule "X after Y", usually one or two, and keeps it at every sort, above the rules database. A mod's own About.xml and the place of Core and the DLCs come first — if they are in the way, the program says the mod "can't stay here".
+If a translation loads before its base mod, drag it below the base mod. Right-click the translation and choose **Remember this place in the load order**.
 
-To remove a mod's rules — "Forget own load order rules (N)" in its menu. All rules are in Settings → "Load order", the "Own load order rules" card.
+The manager remembers the mod's position relative to its neighbours. Your rules take priority over the community database. Requirements in `About.xml` and the positions of Core and DLC come first. The manager tells you if they prevent the placement you chose.
+
+To remove a mod's rules, choose **Forget own load order rules** in its menu. To review all your rules, open **Settings → Load order → Own load order rules**.
 
 ## Mod updates
 
-The **"Updates"** button compares installed mods with the Steam Workshop and marks the ones with a newer version. Steam downloads the updates itself when Steam or the game restarts. If mods are downloaded with SteamCMD, an "Update (N) — SteamCMD" button appears. Without Steam, file dates are compared and the result is marked as an estimate.
+Click **Updates** to compare installed versions with the Workshop. Right-click a mod and choose **What changed** to read the author's notes.
 
-"What changed" in the mod's menu shows the author's notes on the latest updates.
+Steam updates subscriptions when you restart the client or the game. For mods installed through SteamCMD, use **Update (N) — SteamCMD**. Without Steam, the manager compares file dates and labels the result as an estimate.
 
 ## Freezing and the previous version
 
-- **"Freeze this version"** keeps the installed version even when the author publishes an update. A mod from a Steam subscription is copied into the game's Mods folder — the game loads the copy and the subscription stays. "Unfreeze" brings back the Workshop version.
-- **"Restore previous version (from date)"** — when "Updates" finds a newer version, the program copies the installed one beforehand (one copy per mod). If the update broke the game, this item in the mod's menu brings the old version back and freezes the mod. An update Steam downloaded before the check can't be saved any more. Turned on and cleaned up in Settings → "Versions and copies", the "Previous mod versions" card.
+Choose **Freeze this version** to keep using the current version during a playthrough. For Steam subscriptions, the manager copies the mod into the game's `Mods` folder. RimWorld loads that copy and you stay subscribed. **Unfreeze** switches back to the Workshop version.
+
+If an update causes problems, right-click the mod and choose **Restore previous version**. The manager restores the backup and freezes it.
+
+Open **Settings → Versions and copies → Previous mod versions** to enable backups or clear old copies. The manager keeps one previous version per mod. It can only back up the old files if it detects the update before Steam installs it.
 
 ## Other items of the mod's menu
 
-- "Open mod folder", "Open in the Workshop tab".
-- "Move to Recycle Bin", "Unsubscribe", "Unsubscribe and delete", "Reinstall" — these ask first; files go to the Windows Recycle Bin.
-- "Exclude from texture optimization" / "Allow texture optimization".
+Right-click a mod to open its folder or Workshop page. You can also exclude it from texture optimization or allow optimization again.
+
+To cancel a subscription and remove the local files, choose **Unsubscribe and delete**. The manager asks for confirmation before you unsubscribe, delete or reinstall a mod.
