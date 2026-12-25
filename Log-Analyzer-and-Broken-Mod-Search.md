@@ -4,16 +4,15 @@
 
 If RimWorld crashes or reports errors, open **Log Analyzer**. It reads `Player.log` from RimWorld 1.6 or 1.7 and highlights mods associated with errors. Check the error details before deciding which mod caused the crash.
 
-![The Log Analyzer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/log-analyzer.png)
+![The Log Analyzer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/log-analyzer-en.png)
 
-The tab is split into sections, listed on the left: "Overview", "Errors", "Full log", "What changed", "Find the broken mod", "Load time", "In-game load".
+The tab is split into sections, listed on the left: "Errors", "Full log", "What changed", "What overrides what", "Find the broken mod", "Load time", "In-game load".
 
 - **"Analyze"** (on the left) — read the latest log. If the log isn't in the usual folder — "Select log file manually".
-- **"Overview"** — the summary ("The log is clean" or how many problem mods were found), the log's file, lines and errors, and the buttons below.
-- **"Errors"** — the culprit mods with the cause, an explanation and a stack excerpt. The number next to the section shows how many there are.
+- **"Errors"** — the summary on top: the log is clean, or how many problem mods were found. Below it are the culprit mods with the cause, an explanation and a stack excerpt. The number next to the section shows how many there are.
 - **"Full log"** — the whole log with search and a filter: "All", "Errors", "Warnings", "Info".
-- **"Copy for AI"** (in "Overview") — a ready question for an AI assistant: what happened, which mods are suspects, the last lines of the log.
-- **"Save report"** (in "Overview") — as text (`.txt`) or HTML.
+- **"Copy for AI"** — a ready question for an AI assistant: what happened, which mods are suspects, the last lines of the log.
+- **"Save report"** — as text (`.txt`) or HTML.
 
 Common cases are explained in plain words:
 - **Graphics card reset (887a0005)** — the graphics driver was reset while loading a texture, usually from running out of video memory. The series of `failed to create 2D texture` errors after it is a consequence, not the cause. Smaller textures help — the "Go to Optimizer" button.
@@ -27,6 +26,10 @@ On the Mods tab, a mod with errors in the latest log gets an "errors in log" bad
 After a successful run the manager records the mod list and file dates. Click **Save as working run** to capture a snapshot manually.
 
 If crashes start, open **What changed** to check for removed mods, updates and changes in load order. Choose **Find the culprit among updated and added mods** to test only new or updated mods.
+
+### What overrides what
+
+This section shows which enabled mods change the same things and whose version ends up in the game. Sometimes that is on purpose, as with compatibility patches. If you want the other version, change the load order.
 
 ### Loading time
 

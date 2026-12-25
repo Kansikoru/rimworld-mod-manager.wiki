@@ -2,7 +2,7 @@
 
 Use **Optimizer** to convert PNG and JPG mod textures to DDS for RimWorld 1.6 and 1.7. This can reduce loading times and video memory use, especially with large modpacks.
 
-![The Optimizer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/optimizer.png)
+![The Optimizer tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/optimizer-en.png)
 
 ## How it works
 

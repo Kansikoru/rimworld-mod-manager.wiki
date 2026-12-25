@@ -1,27 +1,30 @@
 **English** | [Русский](Переводы)
 
-Choose a target language on the left of the **Translations** tab. Use **For my mods** to check your active list, **Workshop search** to find a specific translation or **Installed** to review translations you already have.
+Choose a target language on the left of the **Translations** tab. **For my mods** lists your mods and helps you find translations for them, **Workshop search** looks for any text, and **Installed** shows the translations you already have.
 
-![The Translations tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/translations.png)
+![The Translations tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/translations-en.png)
 
 ## Find translations for all active mods
 
-1. Choose the "Target Language" — one of 13 popular languages.
-2. In the "For my mods" section press **"Find translations for my mods"**. The program checks every active mod; mods that already have this language are skipped. Found translations show up right away; "Stop" ends the search.
-3. Check the results. Each title must contain both the mod name and the target language. Select the translations you want and click **Subscribe to ticked** or **Download ticked — SteamCMD**.
+1. Choose the **Target Language**, one of 13.
+2. In **For my mods**, click **Find translations for my mods**. The program checks every active mod and skips the ones that already have this language. Found translations show up right away. You can stop the search.
+3. Check the results. The best translation of each mod is ticked, and you can change the ticks. Click **Subscribe to ticked** or **Download ticked — SteamCMD**.
 
-After the download, turn the translations on in the Mods tab and press "Auto-Sort": each translation goes after its mod.
+The manager shows only translations whose title has the mod's name. After the download, turn them on in **Mods** and click **Auto-Sort**: each translation goes after its mod.
+
+The buttons above the list show the untranslated mods, the mods translations were found for, or all of them. Next to them you can search for a mod by name.
 
 ## A translation for one mod
 
-The "Workshop search" section. Select a mod on the Mods tab, then press "For the selected mod". Or type a name into "Search translations in Steam Workshop..." and press "Search".
+Click a mod in the list. The manager looks for a translation of that mod only and shows what it finds under the row. Each translation has its own **Subscribe** button. If nothing is found, click **Search by hand** and change the words.
 
-On the Mods tab, a mod with a translation into the chosen language in the Workshop has a "… translation" badge — click it to open the results.
+On the **Mods** tab, a mod with a translation into the chosen language on the Workshop has a "… translation" badge. Click it to open the results.
 
 ## Delete translations
 
-The "Installed" section has the installed translations into the chosen language.
-- The trash icon of a translation ("Delete and unsubscribe") removes one translation.
-- "Delete All Translations" removes every translation into the chosen language.
+**Installed** shows which mod each translation is for and whether it is enabled.
 
-Check the list before confirming. The manager unsubscribes you from the selected translations on Steam and moves their folders to the trash.
+- The trash icon removes one translation.
+- **Delete All Translations** removes every translation into the chosen language.
+
+Check the list before confirming. The manager unsubscribes you from the selected translations on Steam and moves their folders to the trash. Translations that bring something else along, such as patches, aren't in this list.

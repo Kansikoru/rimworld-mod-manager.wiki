@@ -50,7 +50,7 @@ Use the [broken mod search](Log-Analyzer-and-Broken-Mod-Search#find-the-broken-m
 
 ### A mod update broke the game
 
-If "Save a mod's version before it updates" is on and "Updates" found the new version before Steam downloaded it, the mod's menu has "Restore previous version (from date)". To stop the mod from updating — "Freeze this version".
+Look at the line "Mods updated since the last save" on the Mods tab: it shows what has changed and when. In the mod's menu, choose "Restore a version" and pick the one you had before. The manager downloads it from Steam and freezes it. More in [Freezing and the previous version](Mods-and-Sorting#freezing-and-the-previous-version).
 
 ### I turned mods off by accident or messed up the order
 
@@ -62,4 +62,10 @@ Settings → "App" → "Settings in a file" → "Save to file…", then "Load fr
 
 ### The program closed by itself
 
-[Open an issue](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml) and attach `crash_log.txt` from the [manager’s data directory](Settings). Give the program's version, RimWorld's version and where the game is from (Steam, GOG or another copy).
+Start it again, open Settings → "App" → "Report a bug" and save the report. It already has the crash log, the versions and the mod list. Attach the file to a [bug report on GitHub](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml).
+
+If the program doesn't start, attach `crash_log.txt` from the [manager's data folder](Settings#the-programs-folder). Give the program's version, RimWorld's version and where the game is from (Steam, GOG or another copy).
+
+### The manager doesn't update with the button
+
+"Update" is there since version 2.2.8; before that, new versions are downloaded by hand. If the window offers only the version's page, the program is in a folder it can't write to, such as Program Files. Move it or download the new version yourself. The Linux archive and the macOS app are updated by hand too.

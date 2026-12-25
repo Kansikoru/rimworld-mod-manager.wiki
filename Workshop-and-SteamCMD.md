@@ -4,12 +4,13 @@
 
 Open **Workshop** to find a mod, read its description and check its requirements. Subscribe through Steam if you use the client. To download mods without the client, see **SteamCMD** below.
 
-![The Workshop tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/workshop.png)
+![The Workshop tab](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/workshop-en.png)
 
 - **"Mods"**: the "Search the Workshop…" field, sorting ("Popular this week", "Popular this month", "Most subscribed", "Newest", "Recently updated") and the **"Tags"** menu: the type ("Mod", "Translation", "Scenario") and the game version ("Any version" or a specific one); "Clear tags" turns them all off. Turn pages with "Back" / "Next".
 - Pick a mod to see its description, subscribers, update date and dependencies: which are installed and which aren't.
 - **"Download"** or **"Download with dependencies (+N)"**. Downloads go through Steam or SteamCMD, as set in Settings. Installed mods are marked "installed".
 - **"Collections"**: search collections, see their mods ("N of M installed"), "Save as a modpack" (Core, your DLCs and the collection's mods, already in load order), and a button that downloads every mod of the collection you don't have yet.
+- **"Downloaded"**: the collections you downloaded or added here yourself. The sidebar shows their number next to Workshop.
 
 Every mod's menu on the Mods tab has "Open in the Workshop tab".
 

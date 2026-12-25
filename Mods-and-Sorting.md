@@ -24,13 +24,13 @@ On the **Mods** tab, click outside any text field. Press **Ctrl+Z** to undo a ch
 
 Before saving, you can undo up to 100 changes to the active list, including sorting, automatic fixes and loading a list from a modpack or saved game.
 
-To restore an earlier saved order, click the history icon above **Active Mods**. The manager backs up `ModsConfig.xml` before each save and keeps the last 30 copies. Select a copy, click **Restore**, review the list and click **Save Order**.
+To restore an earlier saved order, click the history icon above **Active Mods**. The manager backs up `ModsConfig.xml` before each save and keeps the last 30 copies. Select a copy, click **Restore**, review the list and click **Save Order**. The same copies are in **Settings → Backups**.
 
-![The Load order history window](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/load-history.png)
+![The Load order history window](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/load-history-en.png)
 
 ## Search, filters and sorting
 
-Each list has its own search box. Both accept a mod name or `packageId`. You can also search **Available Mods** by author.
+Each list has its own search box. Both accept a mod name, a `packageId` or words from your [notes](#notes). You can also search **Available Mods** by author.
 
 The filters above the lists apply to both lists. In a narrow window, click **Filters** to see them. The manager hides options with no matches. A number next to a menu shows how many filters you selected.
 
@@ -47,13 +47,23 @@ Sorting **Available Mods** changes only how the list appears. Keep the folder or
 
 Right-click a mod and choose **Colour**, or choose **Colour of selected** for a group. A dot appears next to the mod name in either list. Choose **No colour** to remove the mark.
 
+You can give the colours names of your own, such as "Nature" or "Vehicles". Open the **Colour** menu and choose **Name the colours…**.
+
 For example, mark the mods in a group green, select green in the **Color** filter and click **Enable Shown**.
 
 > Right-clicking a colour in the filter offers to delete every mod of that colour. Confirming deletes the mods themselves.
 
+## Notes
+
+The mod card has a field for a note: what the mod is for, or what to check after an update. The note saves itself. **Note…** in a mod's menu takes you straight to the field.
+
+A mark appears next to the mod's name. Point at it to read the note.
+
 ## Mod details and relations
 
-Select a mod to see its author, supported game versions, dependencies and source. You can place **Mod Details** on the right or below **Active Mods**.
+Select a mod to see its author, supported game versions, dependencies and source. You can place **Mod Details** on the right, below **Active Mods** or in a separate window. To detach the card, click the arrow icon in its corner. In its own window the card shows a large picture of the mod and follows your selection in the list. Close the window to put the card back.
+
+Open **Why the mod is here** to see the rules that decided its place. If another mod changes the same things, the card shows which of the two overrides the other.
 
 Both lists highlight translations, add-ons, the base mod and dependencies. You can also see which other mods require the selected mod.
 
@@ -91,7 +101,7 @@ To see hidden copies again, open **Settings → Versions and copies** and click 
 
 ## Warning about the last save
 
-If you disable mods used by your latest save, the manager offers two options. **Turn back on** undoes the change. **Keep them off** leaves the mods disabled. Without those mods, the save may fail to load or lose items, buildings and pawns they added.
+If you disable mods used by your latest save, the manager offers two options. **Turn back on** undoes the change. **Keep them off** leaves the mods disabled. Without those mods, the save may fail to load or lose items, buildings and pawns they added. The manager reads the save and shows what it would lose.
 
 This warning doesn't appear when you load an entire modpack, a list from a save or a backup.
 
@@ -109,17 +119,29 @@ To remove a mod's rules, choose **Forget own load order rules** in its menu. To 
 
 ## Mod updates
 
-Click **Updates** to compare installed versions with the Workshop. Right-click a mod and choose **What changed** to read the author's notes.
+While Steam is running, it checks your subscriptions about every 45 minutes and downloads new versions right away. The manager compares your mods with the Workshop at startup and marks the ones with a newer version. Click **Updates** to check again. To read the author's notes, right-click a mod and choose **What changed**.
 
-Steam updates subscriptions when you restart the client or the game. For mods installed through SteamCMD, use **Update (N) — SteamCMD**. Without Steam, the manager compares file dates and labels the result as an estimate.
+For mods installed through SteamCMD, use **Update (N) — SteamCMD**. Without Steam, the manager compares file dates and labels the result as an estimate.
+
+### Updated since the last save
+
+If mods were updated after your last save, a line above the lists shows how many. It also tells you if the game version has changed. Click **Show**.
+
+![The Updated since the last save window](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/updated-en.png)
+
+Click a mod to read what its author changed. From here you can also restore an earlier version, freeze the current one or open the mod's page. If the game broke after the updates, click **Find the culprit among them**. The [broken mod search](Log-Analyzer-and-Broken-Mod-Search#find-the-broken-mod) then checks only these mods.
+
+The cross hides the line until something else is updated. To turn the check off, open **Settings → Versions and copies**.
 
 ## Freezing and the previous version
 
 Choose **Freeze this version** to keep using the current version during a playthrough. For Steam subscriptions, the manager copies the mod into the game's `Mods` folder. RimWorld loads that copy and you stay subscribed. **Unfreeze** switches back to the Workshop version.
 
-If an update causes problems, right-click the mod and choose **Restore previous version**. The manager restores the backup and freezes it.
+If an update causes problems, right-click the mod and choose **Restore a version**. The menu lists the versions you had before, with their dates and the first words of the author's notes. The one your last save was made with is marked. The manager downloads the version you pick from Steam through SteamCMD and freezes it, so new updates leave it alone. No Steam account is needed for this. If SteamCMD isn't installed yet, the manager downloads it first, about 45 MB.
 
-Open **Settings → Versions and copies → Previous mod versions** to enable backups or clear old copies. The manager keeps one previous version per mod. It can only back up the old files if it detects the update before Steam installs it.
+The manager learns about earlier versions from Steam's log, which goes back a few weeks, and remembers them. If the menu has no such item, the earlier version is unknown.
+
+> Before 2.2.8 the manager copied mods before an update. These copies are no longer needed and go to the Recycle Bin when the new version starts for the first time.
 
 ## Other items of the mod's menu
 

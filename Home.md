@@ -24,23 +24,35 @@ Choose the file for your system from the [latest release](https://github.com/Kan
 
 ### The window
 
-The sidebar shows **Mods** and **Workshop** by default. To show more tabs, open **Settings → Tabs**. The number next to **Workshop** tells you how many mods have updates.
+The sidebar shows **Mods** and **Workshop** by default. To show more tabs, open **Settings → Tabs**. The numbers count your active mods, modpacks, saves and downloaded collections.
 
 Press **Ctrl+K** to find a tab, setting, modpack, save or action. To report a bug or suggest a feature, open **Settings → App**.
+
+When a new version of the manager is out, a badge appears under **Play**. Click it to see what is new and to [update](Settings#updating-the-program).
+
+### Separate windows
+
+You can drag any window of the manager outside the program, for example to a second monitor. You can detach a tab as well. Point at its name in the sidebar and click the arrow on the right, or right-click the tab and choose **Open in its own window**. Close that window to put the tab back. **Settings** always stays in the main window.
+
+The [mod card](Mods-and-Sorting#mod-details-and-relations) can be detached too, with a large picture of the mod.
+
+![The Saves tab and the mod card in windows of their own](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/windows-en.png)
+
+In Steam Deck's Game Mode, the windows open inside the program.
 
 ### Pages
 
 | Page | About |
 |---|---|
-| [Mods and Sorting](Mods-and-Sorting) | Mod lists, filters, colours, dependencies, load order, undo, updates and previous versions |
+| [Mods and Sorting](Mods-and-Sorting) | Mod lists, filters, colours, notes, dependencies, load order, undo, updates and earlier versions |
 | [Modpacks](Modpacks) | Several mod lists, import and export, Steam collections, merging and comparing |
-| [Saves](Saves) | How to restore the mod list and load order from a save |
+| [Saves](Saves) | How to restore the mod list and load order from a save, RimSaves folders |
 | [Workshop and SteamCMD](Workshop-and-SteamCMD) | The Workshop tab, downloading mods without the Steam client |
 | [Translations](Translations) | Finding translations for all active mods at once |
 | [Texture Optimizer](Texture-Optimizer) | Converting textures to DDS, a size limit, rollback |
 | [Log Analyzer and Broken Mod Search](Log-Analyzer-and-Broken-Mod-Search) | Reading Player.log, loading time, identifying the mod that causes a crash |
 | [Companion Mod](Companion-Mod) | How to measure loading time and collect data from RimWorld |
-| [Settings](Settings) | Paths, launch, tabs, rules database, "Settings in a file" |
+| [Settings](Settings) | Appearance, paths, launch, tabs, backups, updating the manager, bug report |
 | [Troubleshooting](Troubleshooting) | What to do when something goes wrong |
 
 ### Where the program keeps its data
@@ -55,7 +67,7 @@ Modpacks appear in RimWorld’s mod menu because the manager saves them in the g
 
 ### Found a bug?
 
-If the manager itself fails, [report the bug](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml). If RimWorld crashes with mods enabled, start with [Log Analyzer and Broken Mod Search](Log-Analyzer-and-Broken-Mod-Search).
+If the manager itself fails, open **Settings → App → Report a bug**, save the report and attach it to a [bug report on GitHub](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml). If RimWorld crashes with mods enabled, start with [Log Analyzer and Broken Mod Search](Log-Analyzer-and-Broken-Mod-Search).
 
 ---
 
@@ -81,23 +93,35 @@ If the manager itself fails, [report the bug](https://github.com/Kansikoru/rimwo
 
 ### Окно программы
 
-При первом запуске на боковой панели видны **Моды** и **Workshop**. Остальные вкладки можно включить в разделе **Настройки → Вкладки**. Число рядом с **Workshop** показывает, сколько модов можно обновить.
+При первом запуске на боковой панели видны **Моды** и **Workshop**. Остальные вкладки можно включить в разделе **Настройки → Вкладки**. Числа показывают, сколько у вас активных модов, сборок, сохранений и скачанных коллекций.
 
 Нажмите **Ctrl+K**, чтобы найти вкладку, настройку, сборку, сохранение или действие. Сообщить об ошибке или предложить идею можно в разделе **Настройки → Программа**.
+
+Когда выходит новая версия менеджера, под кнопкой **Играть** появляется плашка. Нажмите на неё, чтобы узнать, что нового, и [обновить программу](Настройки#обновление-программы).
+
+### Отдельные окна
+
+Любое окно менеджера можно перетащить за пределы программы, например на второй монитор. Вкладку тоже можно открепить. Наведите указатель на её название в боковой панели и нажмите стрелку справа или щёлкните по вкладке правой кнопкой мыши и выберите **Открыть в отдельном окне**. Закройте это окно, и вкладка вернётся в программу. **Настройки** всегда остаются в главном окне.
+
+Открепить можно и [карточку мода](Моды-и-сортировка#подробности-о-моде-и-связи), там она показывает большую картинку.
+
+![Вкладка «Сохранения» и карточка мода в отдельных окнах](https://raw.githubusercontent.com/wiki/Kansikoru/rimworld-mod-manager/images/windows-ru.png)
+
+В игровом режиме Steam Deck окна открываются внутри программы.
 
 ### Разделы
 
 | Страница | О чём |
 |---|---|
-| [Моды и сортировка](Моды-и-сортировка) | Списки модов, фильтры, цвета, зависимости, порядок загрузки, отмена правок, обновления и прошлые версии |
+| [Моды и сортировка](Моды-и-сортировка) | Списки модов, фильтры, цвета, заметки, зависимости, порядок загрузки, отмена правок, обновления и прошлые версии |
 | [Сборки](Сборки) | Несколько списков модов, импорт и экспорт, коллекции Steam, объединение и сравнение |
-| [Сохранения](Сохранения) | Как восстановить список модов и порядок загрузки из сохранения |
+| [Сохранения](Сохранения) | Как восстановить список модов и порядок загрузки из сохранения, папки RimSaves |
 | [Workshop и SteamCMD](Workshop-и-SteamCMD) | Вкладка Workshop, загрузка модов без клиента Steam |
 | [Переводы](Переводы) | Поиск переводов сразу для всех активных модов |
 | [Оптимизатор текстур](Оптимизатор-текстур) | Конвертация текстур в DDS, ограничение размера, откат |
 | [Анализатор логов и поиск сломанного мода](Анализатор-логов-и-поиск-сломанного-мода) | Разбор Player.log, время загрузки, поиск мода, из-за которого вылетает игра |
 | [Мод-компаньон](Мод-компаньон) | Как измерить время загрузки и получить данные из игры |
-| [Настройки](Настройки) | Пути, запуск, вкладки, база правил, «Настройки в файле» |
+| [Настройки](Настройки) | Внешний вид, пути, запуск, вкладки, бэкапы, обновление программы, отчёт об ошибке |
 | [Частые проблемы](Частые-проблемы) | Что делать, если что-то пошло не так |
 
 ### Где программа хранит данные
@@ -112,4 +136,4 @@ If the manager itself fails, [report the bug](https://github.com/Kansikoru/rimwo
 
 ### Нашли ошибку?
 
-Если ошибка возникла в менеджере, [сообщите о ней](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml). Если с включёнными модами вылетает сама игра, начните со страницы [Анализатор логов и поиск сломанного мода](Анализатор-логов-и-поиск-сломанного-мода).
+Если ошибка возникла в менеджере, откройте **Настройки → Программа → Нашёл баг**, сохраните отчёт и приложите его к [сообщению на GitHub](https://github.com/Kansikoru/rimworld-mod-manager/issues/new?template=bug_report.yml). Если с включёнными модами вылетает сама игра, начните со страницы [Анализатор логов и поиск сломанного мода](Анализатор-логов-и-поиск-сломанного-мода).
